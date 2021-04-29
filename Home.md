@@ -1,6 +1,6 @@
 # Project 1 - PDI <br>
 
-(1) Define and Formalize 
+(1) Define and Formalize <br>
 Implement a 'halftone' algorithm using a Thresholding technique to do it in a simple way. 
 Apply to a grayscale image. <br>
 (2) Set the shading correction for an image. <br>
