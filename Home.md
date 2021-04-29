@@ -39,6 +39,10 @@ To assign functions, commands or artistic operations at each point in a vector. 
 `.` <br> 
 So as not to display the attributes of the operations in the output window. <br>
 `;` <br>
+Repetition structure and end of repetition structure, respectively. <br>
+`for` | `endfor` <br>
+Conditional structure and end of conditional structure, respectively. <br>
+`if` | `elseif` | `endif` <br>
 
 --
 ### References:
