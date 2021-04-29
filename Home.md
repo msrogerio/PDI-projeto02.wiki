@@ -1,8 +1,8 @@
 # Project 1 - PDI <br>
 
-(1) Define and Formalize <br>
-Implement a 'halftone' algorithm using a Thresholding technique to do it in a simple way. <br>
-Apply to a grayscale image. <br>
+(1) Define and Formalize 
+Implement a 'halftone' algorithm using a Thresholding technique to do it in a simple way. 
+Apply to a grayscale image. 
 (2) Set the shading correction for an image. <br>
 Apply Shading Repair to an Image. <br>
 Image: **tungsten_filament_shaded.tif**; default: **tungsten_sensor_shading.tif** <br>
